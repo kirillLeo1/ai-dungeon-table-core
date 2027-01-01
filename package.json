@@ -1,0 +1,18 @@
+{
+  "name": "ai-dungeon-table-core",
+  "version": "0.1.0",
+  "description": "A small reusable dice and AI narrator engine extracted from AI Dungeon Table.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "demo": "node examples/demo.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
